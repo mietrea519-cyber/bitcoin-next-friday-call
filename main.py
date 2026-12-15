@@ -6,9 +6,9 @@ from pathlib import Path
 # signal that matters is the reversal inside last week: a $571m ETF
 # inflow week, then $238m pulled Thu-Fri once the Fed had hiked.
 LINE = (
-    "BTC $44,920 on Fri Dec 18: the Fed's Dec 9 hike restarted ETF "
-    "selling (-$238m Thu-Fri), so last week's $571m inflow was a "
-    "head-fake, not a floor."
+    "BTC $44,920 on Fri, Dec 18: the Fed's 25bp Dec 9 hike flipped "
+    "ETFs back to selling ($238m out Thu-Fri), burying last week's "
+    "$571m inflow head-fake."
 )
 
 
